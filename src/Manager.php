@@ -188,8 +188,7 @@ class Manager
             $this->customClaims,
             $persistentClaims,
             [
-                'sub' => $payload['sub'],
-                'iat' => $this->refreshIat ? Utils::now()->timestamp : $payload['iat'],
+                'sub' => $payload['sub']
             ]
         );
     }
